@@ -1,6 +1,6 @@
 # Ex.No: 8  Implementation of Path finding using A* algorithm
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 30.11.2026                                                                            
+### REGISTER NUMBER : 212224240080
 ### AIM: 
 To write a program to create graph using waypoints and use A* algorithm to find path between source and destination.
 ### Algorithm:
@@ -136,10 +136,14 @@ Check the following
 2. Neighbors set manually via Inspector
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
+```
 ### Output:
 
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/41d5f722-da1e-4b8f-9375-96e5d00a3702" />
 
+<img width="1917" height="963" alt="image" src="https://github.com/user-attachments/assets/6d54c939-67d3-4b95-8da1-e6cbf57b70dc" />
 
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/f762cb09-b9e5-40f0-8f40-bd00220ebce8" />
 
 
 
