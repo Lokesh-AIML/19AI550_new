@@ -1,6 +1,6 @@
 # Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 30.11.2026                                                                          
+### REGISTER NUMBER : 212224240080
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
 ### Installation Required 
@@ -157,14 +157,12 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
 ### Output:
 
+<img width="1265" height="677" alt="image" src="https://github.com/user-attachments/assets/79c38ddf-72e7-496a-a8e7-73e3d63398c0" />
 
-
-
-
-
-
+<img width="1265" height="108" alt="image" src="https://github.com/user-attachments/assets/9b7a8912-6064-4e2e-9c88-636a7458937b" />
 
 
 ### Result:
